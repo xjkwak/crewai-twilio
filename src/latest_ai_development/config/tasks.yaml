@@ -1,0 +1,10 @@
+qa_task:
+  description: >
+    Answer the following question: {query}
+    Provide a comprehensive, accurate, and helpful response.
+    If you need additional context or the question is unclear, make reasonable assumptions
+    and state them in your response.
+  expected_output: >
+    A clear, concise, and accurate answer to the question.
+    The response should be well-structured and easy to understand.
+  agent: qa_agent
